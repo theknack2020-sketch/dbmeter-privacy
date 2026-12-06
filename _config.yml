@@ -1,0 +1,3 @@
+# An older copy of the privacy policy stays in the repository but is not published on the website.
+exclude:
+  - privacy-policy.md
